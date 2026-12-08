@@ -13,6 +13,8 @@
 
   display: flex;
   flex: 1;
+  min-height: 100vh;
+  min-height: 100dvh;
   flex-direction: column;
   align-items: center;
   justify-content: center;
@@ -116,7 +118,8 @@ a.secondary {
 
 @media (max-width: 600px) {
   .main {
-    padding: 48px 24px;
+    padding: calc(48px + env(safe-area-inset-top)) 24px
+      calc(48px + env(safe-area-inset-bottom));
   }
 
   .intro {

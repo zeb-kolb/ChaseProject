@@ -50,7 +50,6 @@ export default function Search() {
       }
       setMatchedItem(matchedItem);
 
-      const meal = occurrence.meal ?? "meal not specified";
       const today = new Date();
       let prefix = "";
 
