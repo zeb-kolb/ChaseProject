@@ -214,22 +214,34 @@ a.secondary {
 .go:disabled { opacity: 0.4; cursor: default; }
 
 @media (max-width: 600px) {
+  .main {
+    padding: 48px 24px;       
+    min-width: 0;
+  }
+
+  .intro {
+    width: 100%;              
+    min-width: 0;
+    align-items: stretch;      
+  }
+
+  .intro form {
+    width: 100%;
+    min-width: 0;
+  }
+
+
   .nowrap {
-    display: flex;              
+    display: flex;
     align-items: center;
     gap: 0.25em;
     margin-top: 0.3em;
-    white-space: nowrap;
   }
-
   .input {
-    flex: 1 1 0;               
-    min-width: 0;               
+    flex: 1 1 0;
+    min-width: 0;
     width: auto;
-    field-sizing: fixed;        
+    field-sizing: fixed;
   }
-
-  .go {
-    flex: none;                 
-  }
+  .go { flex: none; }
 }
