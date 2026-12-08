@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Todos",
-  description: "A todo list powered by Supabase",
+  title: "Chase",
+  description: "I <3 Chase Nuggets",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
