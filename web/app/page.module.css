@@ -165,6 +165,7 @@ a.secondary {
   border-radius: 6px;
    width: 8.5em; 
   font: inherit;
+  color: var(--text-primary)
 
 }
 .input::placeholder {
@@ -244,4 +245,10 @@ a.secondary {
     field-sizing: fixed;
   }
   .go { flex: none; }
+}
+
+.intro p {
+  font-family: var(--font-geist-mono);
+  font-size: 0.9em;
+  color: var(--text-primary)
 }
