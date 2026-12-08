@@ -212,3 +212,24 @@ a.secondary {
 .go:hover:not(:disabled) { transform: scale(1.06); }
 .go:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
 .go:disabled { opacity: 0.4; cursor: default; }
+
+@media (max-width: 600px) {
+  .nowrap {
+    display: flex;              
+    align-items: center;
+    gap: 0.25em;
+    margin-top: 0.3em;
+    white-space: nowrap;
+  }
+
+  .input {
+    flex: 1 1 0;               
+    min-width: 0;               
+    width: auto;
+    field-sizing: fixed;        
+  }
+
+  .go {
+    flex: none;                 
+  }
+}
