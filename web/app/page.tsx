@@ -1,6 +1,7 @@
 
 import styles from "./page.module.css";
 import Search from "./search";
+import Footer from "./components/footer";
 
 export default function Home() {
   
@@ -13,6 +14,7 @@ export default function Home() {
         </div>
         
       </main>
+      <Footer />
     </div>
   );
 }
