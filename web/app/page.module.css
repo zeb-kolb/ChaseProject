@@ -16,7 +16,7 @@
   justify-content: center;
   font-family: var(--font-geist-sans);
   background-color: var(--background);
-  background-image: url("/Paper-Moon.png");
+  background-image: url("/ChaseProject/Paper-Moon.png");
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -167,6 +167,9 @@ a.secondary {
   font: inherit;
 
 }
+.input::placeholder {
+  color: #d9d9d9;
+}
 
 @supports (field-sizing: content) {
   .input {
@@ -179,3 +182,33 @@ a.secondary {
 .nowrap {
   white-space: nowrap;
 }
+
+.button {
+  font-family: var(--font-geist-sans);
+  font-size: 1em;
+  background: color-mix(in srgb, currentColor 0%, transparent);
+  padding: 2px;
+  border: 2px solid var(--button-outline);
+  border-radius: 6px;
+   width: 8.5em; 
+  font: inherit;
+
+}
+.go {
+  display: inline-grid;
+  place-items: center;
+  font-size: inherit;                 
+  width: max(1.1em, 44px);
+  height: max(1.1em, 44px);
+  margin-left: 0.3em;
+  vertical-align: middle;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #2f6fb5;                     
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+.go:hover:not(:disabled) { transform: scale(1.06); }
+.go:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+.go:disabled { opacity: 0.4; cursor: default; }
