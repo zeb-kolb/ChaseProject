@@ -10,7 +10,7 @@ Live at <b> https://chase.zebkolb.com </b>
 <ul>
   <li>The statically rendered Next.js frontend is located in <a href="web">web</a>.</li>
   <li>It pulls data from a Supabase table that is populated from Carolina Dining Services Data. </li>
-  <li>This data is updated each morning by a GitHub Actions <a href="scraper/scraper.py">scraper</a>.</li>
+  <li>This data is updated each morning by a GitHub Actions <a href="scraper/scrape.py">scraper</a>.</li>
 </ul>
 
 <br>
