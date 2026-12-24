@@ -72,7 +72,7 @@ def main():
         print(f"{day}: {len(items)} items, {len(occ)} servings")
         time.sleep(3)  # be polite
     if total == 0:
-        print("Parsed zero servings across all days."
+        print("Parsed zero servings across all days.")
         sys.exit(0)
 
 if __name__ == "__main__":
