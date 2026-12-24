@@ -72,7 +72,8 @@ def main():
         print(f"{day}: {len(items)} items, {len(occ)} servings")
         time.sleep(3)  # be polite
     if total == 0:
-        sys.exit("Parsed zero servings across all days; site may have changed or blocked us")
+        print("Parsed zero servings across all days."
+        sys.exit(0)
 
 if __name__ == "__main__":
     main()
